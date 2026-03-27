@@ -1,47 +1,36 @@
-**English** | [中文](README.zh-CN.md)
+# AI Builders CN — 追踪建造者，不追踪网红
 
-# Follow Builders, Not Influencers
+追踪 X/Twitter 和 YouTube 上顶尖 AI 建造者的最新动态，自动整理成中文简报，定时推送到**飞书**。
 
-An AI-powered digest that tracks the top builders in AI — researchers, founders, PMs,
-and engineers who are actually building things — and delivers curated summaries of
-what they're saying.
+**理念：** 关注真正在造产品、有原创观点的人，不关注只会转发的网红。
 
-**Philosophy:** Follow people who build products and have original opinions, not
-influencers who regurgitate information.
+## 你会收到什么
 
-## What You Get
+每日或每周简报，通过飞书推送，包含：
 
-A daily or weekly digest delivered to your preferred messaging app (Telegram, Discord,
-WhatsApp, etc.) with:
+- X/Twitter 上 25 位 AI 建造者的最新观点摘要
+- 顶尖 AI 播客/YouTube 频道的新内容摘要
+- Anthropic 等官方博客的最新文章
+- 所有内容均附原文链接，可直接点击查看
+- 支持中文、英文或双语
 
-- Summaries of new podcast episodes from top AI podcasts
-- Key posts and insights from 25 curated AI builders on X/Twitter
-- Full articles from official AI company blogs (Anthropic Engineering, Claude Blog)
-- Links to all original content
-- Available in English, Chinese, or bilingual
+## 快速开始
 
-## Quick Start
+1. 安装 OpenClaw，连接飞书频道
+2. 安装此 Skill：`git clone https://github.com/你的用户名/ai-builders-cn.git ~/skills/ai-builders-cn`
+3. 对 Agent 说"设置 ai-builders-cn"或执行 `/ai`
+4. Agent 会引导你完成设置（频率、时间、语言）
 
-1. Install the skill in your agent (OpenClaw or Claude Code)
-2. Say "set up follow builders" or invoke `/follow-builders`
-3. The agent walks you through setup conversationally — no config files to edit
+无需 API Key，内容从中央数据源自动拉取，首次设置后立即收到第一份简报。
 
-The agent will ask you:
-- How often you want your digest (daily or weekly) and what time
-- What language you prefer
-- How you want it delivered (Telegram, email, or in-chat)
+## 修改设置
 
-No API keys needed — all content is fetched centrally.
-Your first digest arrives immediately after setup.
+直接用对话修改，无需编辑配置文件：
 
-## Changing Settings
-
-Your delivery preferences are configurable through conversation. Just tell your agent:
-
-- "Switch to weekly digests on Monday mornings"
-- "Change language to Chinese"
-- "Make the summaries shorter"
-- "Show me my current settings"
+- "改成每周一早上推送"
+- "语言改成中文"
+- "摘要写短一点"
+- "显示我的当前设置"
 
 The source list (builders and podcasts) is curated centrally and updates
 automatically — you always get the latest sources without doing anything.
@@ -81,22 +70,18 @@ These are plain English instructions, not code. Changes take effect on the next 
 - [Anthropic Engineering](https://www.anthropic.com/engineering) — technical deep-dives from the Anthropic team
 - [Claude Blog](https://claude.com/blog) — product announcements and updates from Claude
 
-## Installation
+## 安装
 
-### OpenClaw
+### OpenClaw（推荐，支持飞书推送）
 ```bash
-# From ClawhHub (coming soon)
-clawhub install follow-builders
-
-# Or manually
-git clone https://github.com/zarazhangrui/follow-builders.git ~/skills/follow-builders
-cd ~/skills/follow-builders/scripts && npm install
+git clone https://github.com/你的用户名/ai-builders-cn.git ~/skills/ai-builders-cn
+cd ~/skills/ai-builders-cn/scripts && npm install
 ```
 
-### Claude Code
+### Claude Code（按需触发，无自动推送）
 ```bash
-git clone https://github.com/zarazhangrui/follow-builders.git ~/.claude/skills/follow-builders
-cd ~/.claude/skills/follow-builders/scripts && npm install
+git clone https://github.com/你的用户名/ai-builders-cn.git ~/.claude/skills/ai-builders-cn
+cd ~/.claude/skills/ai-builders-cn/scripts && npm install
 ```
 
 ## Requirements
